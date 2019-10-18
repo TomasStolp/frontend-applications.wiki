@@ -15,11 +15,11 @@ Het NMVW bestaat uit de volgende musea:
 Aan ons is de opdracht om interessante invalshoeken te vinden in deze grote collectie data en deze invalshoeken te ontsluiten in een webapp waarmee we een doelgroep aanspreken die misschien nog niet betrokken is bij het NMVW en de musea.
 
 ## Collectie
-De collectie bestaat overwegend uit objecten uit voormalig Nederlands-Indië. 
+De collectie bestaat overwegend uit objecten uit voormalig Nederlands-Indië. Het lijkt mij interessant om daar iets mee te doen omdat ik ook gedeeltelijk roots heb liggen in Indonesië. De collectie is ook weer onder te verdelen in objecten, albums en foto's.
+
 ### Thesaurus
-Het NMVW heeft een thesaurus gemaakt. 
-### Objecten
-### Fotocollectie
+Het NMVW heeft een thesaurus gemaakt. Dat is eigenlijk een hele grote boomstructuur met termen. Dit is kortom waarin alle termen zijn gedefinieerd. 
+
 ## Linked Open Data
 ### RDF
 
