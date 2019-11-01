@@ -8,3 +8,23 @@ We zaten in een react groep waarvan er maar weinig framework ervaring hadden. Ee
 De discussie vond ik zeer interessant. Danny zei heel mooi: "Het is niet een ja en nee discussie of je wel of niet een framework moet gebruiken. Dat is in elke usecase weer anders."
 
 Het gaat erom dat je kunt onderbouwen wanneer en waarom je een framework inzet. En als je behendiger wordt in vanilla JS, dan hoef je je minder druk te maken als je tegen een vacature aanloop waarin 10 jaar React ervaring wordt gevraagd.
+
+## Individueel proces
+
+### Wat heb ik geleerd? 
+
+#### Beter begrip syntactic sugar Async Await 
+Asynchronous Javascript is een mooi en onmisbaar concept als je websites ontwikkelt waar dynamische data in om gaat.
+Aan het einde van blok tech had ik wel een beter begrip van Javascript promises, maar ik bleef het lastig vinden. Langzamerhand na het zelf kijken van video's heb ik steeds een beter begrip gekregen van hoe promises werken en hoe je die kunt afhandelen.
+
+Een syntatic laag daarboven op is Async await. Op de achtergrond werkt het in principe nog steeds als een promise, alleen je hoeft niet meer 3/4 .then(_) te schrijven. Wat async await doet is het volgende. Als je in een functie data wilt ophalen dan duurt dat vaak even. Als je bijvoorbeeld een request doet naar een database, duurt het vaak wel even voor je een response krijgt. Misschien is dit enkele seconden of zelfs milliseconden, maar de data is er hoe dan ook niet meteen. Als je dus een fetch('') opslaat  
+
+- React Router
+
+- Beter begrip van de scope van this en mogelijke oplossingen
+- Beter begrip van de flow van data in React, props en compoonents
+
+### Waar liep ik tegenaan?
+- Ik liep tegen
+### Waar ben ik trots op?
+### Wat had ik de volgende keer anders gedaan
