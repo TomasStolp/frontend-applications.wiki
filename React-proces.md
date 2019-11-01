@@ -27,14 +27,17 @@ Als je bijvoorbeeld een request doet naar een database, duurt het vaak wel even 
 ```
 
 Maar als je meerdere stappen wilt ondernemen en .then() gaat chainen, dan kan dit best langdradig worden. Daarom is volgens mij ```async await``` in het leven geroepen```. Met het keyword ```async``` kun je een function asynchronous maken. Binnen een functie waarvoor je async zet, kun je await gebruiken. Await kun je voor iets zetten wat je afwacht zoals een fetch. Als je het resultaat vervolgens om wilt zetten naar JSON met de .json() method, moet je die ook weer oppakken in een variabele waarin je dat await. Dat komt omdat .json() ook een promise returned omdat het even kan duren.
-Ik heb dit proces in een aparte module gestopt die ik in kan laden zodat ik overal queries zou kunnen schrijven en data kan returnen met deze functie
+Ik heb dit proces in een aparte module gestopt die ik in kan laden zodat ik overal queries zou kunnen schrijven en data kan returnen met deze functie.
 
 ### React Router
-
+Ik heb React Router gebruikt om verschillende componenten in te laden in de app.js op basis van de request die de user doet. Daarvoor heb ik een npm package gebruikt die het leven een stuk gemakkelijker maakt. Ik moet alleen zeggen dat ik het uiteindelijk niet uitbundig heb gebruikt omdat ik vast liep met andere dingen binnen React waar ik later in dit verhaal op terugkom. Het enige waar ik geen erg in had was dat het een statische link de Route kan triggeren, maar dat je een aantal dingen moet wijzigen en een dynamische link moet gebruiken om het werkend te krijgen op Github Pages.
 
 ### Beter begrip van de flow van data in React en compoonents
+Het moeilijkste onderdeel van react en waarschijn
 
 ### Props & States
+
+### GitHub pages deployment
 
 ### Waar liep ik tegenaan?
 W
