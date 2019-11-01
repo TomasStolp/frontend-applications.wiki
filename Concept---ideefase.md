@@ -5,8 +5,13 @@
 ### 3. Foto's verzamelen per historische gebeurtenis in het turbulente verleden van de afgelopen eeuw in Indonesië.
 
 ** En toen? **
-Ik vond het idee best interessant, maar eigenlijk ook wel best saai misschien. Maar als ik te groot ga denken, dan is het technisch ook steeds complexer. Ik ben toen naar Laurens gegaan voor advies. 
-Is het dan nog wel technisch haalbaar? 
+Ik vond het idee best interessant, maar eigenlijk ook wel best saai misschien. Maar als ik te groot ga denken, dan is het technisch ook steeds complexer. Is het dan nog wel technisch haalbaar? Toen ben ik naar Laurens gegaan voor advies. Die vertelde dat ik best groot mag dromen en dat ik mij niet hoef te laten beperken door techniek. De techniek zal misschien nooit compleet af zijn in 2 weken. 
+
+## SPARQL
+De basis van SPARQL begon ik ondertussen wel te snappen, maar waar ik nog steeds moeite mee heb is het zien van wat voor data attributen er nou allemaal zijn. Ik ben regelmatig door de data story van Ivo heen gegaan om inspiratie op te doen van de soorten data die je kunt ophalen en ik heb ook de thesaurus opgezocht. Ik snapte alleen het subject => predicaat => object nog niet helemaal. Ik wilde graag een aantal grote steden onder Indonesië ophalen. Ik dacht dat dat wel kon, zo'n laag omlaag vanaf Indonesië, maar zo simpel is het helaas niet. En toen begreep ik het concept van de Linked Open Data iets beter. Het staat toch allemaal een soort los van elkaar. Daarom kun je niet zomaar een stap omlaag vanaf Indonesië. Of nou ja, Ivo zegt dat je wel narrower kunt gebruiken om een laag dieper te gaan, maar dat het geen garantie biedt dat je dan specifiek grote steden terugkrijgt. Het kunnen ook provincies, steden, gebieden etc zijn. Lastig dus. 
+
+
+Toen heb ik mijn concept iets aangescherpt. Ik 
 
 
 
