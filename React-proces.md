@@ -26,12 +26,19 @@ Als je bijvoorbeeld een request doet naar een database, duurt het vaak wel even 
 .finally() 
 ```
 
-- React Router
+Maar als je meerdere stappen wilt ondernemen en .then() gaat chainen, dan kan dit best langdradig worden. Daarom is volgens mij ```async await in het leven geroepen```. Op het moment
 
-- Beter begrip van de scope van this en mogelijke oplossingen
-- Beter begrip van de flow van data in React, props en compoonents
+### React Router
+
+
+### Beter begrip van de flow van data in React en compoonents
+
+### Props & States
 
 ### Waar liep ik tegenaan?
-- Ik liep tegen
+W
+
 ### Waar ben ik trots op?
+Ik ben er trots op dat ik uiteindelijk toch
+
 ### Wat had ik de volgende keer anders gedaan
