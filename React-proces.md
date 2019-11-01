@@ -17,7 +17,14 @@ Het gaat erom dat je kunt onderbouwen wanneer en waarom je een framework inzet. 
 Asynchronous Javascript is een mooi en onmisbaar concept als je websites ontwikkelt waar dynamische data in om gaat.
 Aan het einde van blok tech had ik wel een beter begrip van Javascript promises, maar ik bleef het lastig vinden. Langzamerhand na het zelf kijken van video's heb ik steeds een beter begrip gekregen van hoe promises werken en hoe je die kunt afhandelen.
 
-Een syntatic laag daarboven op is Async await. Op de achtergrond werkt het in principe nog steeds als een promise, alleen je hoeft niet meer 3/4 .then(_) te schrijven. Wat async await doet is het volgende. Als je in een functie data wilt ophalen dan duurt dat vaak even. Als je bijvoorbeeld een request doet naar een database, duurt het vaak wel even voor je een response krijgt. Misschien is dit enkele seconden of zelfs milliseconden, maar de data is er hoe dan ook niet meteen. Als je dus een fetch('') opslaat  
+Een syntatic laag daarboven op is Async await. Op de achtergrond werkt het in principe nog steeds als een promise, alleen je hoeft niet meer 3/4 .then(_) te schrijven. Wat async await doet is het volgende. Als je in een functie data wilt ophalen dan duurt dat vaak even. 
+
+Als je bijvoorbeeld een request doet naar een database, duurt het vaak wel even voor je een response krijgt. Misschien is dit enkele seconden of zelfs milliseconden, maar de data is er hoe dan ook niet meteen. Als je dus een fetch('') bind aan een variabele en dat de variabele logt, dan is het vaak zo (waarschijnlijk altijd zo) dat je data daar niet aan gekoppeld is, maar dat je de promise opslaat die de fetch terug stuurt. Omdat de fetch een promise returned, kun je gebruik maken van
+ ```
+.then()
+.catch()
+.finally() 
+```
 
 - React Router
 
