@@ -35,5 +35,6 @@ Uiteindelijk ben ik daar een beetje bij gebleven en ben ik het in de tussentijd 
 Ik ben nog niet helemaal tevreden, maar tevreden zal ik nooit zo snel zijn. Ik heb wel een beetje een onvoldaan gevoel over het feit dat dit concept niet meer helemaal realiseerbaar is. Ik neem nu even genoegen met mijn ideeën en de weg ernaar toe en als ik tijd over heb wil ik graag zelf verder werken aan dit project. Want toen ik beetje bij beetje ook iets op mijn beeldscherm kon genereren begon het iets meer tot leven te komen en begon ik het ook steeds leuker te vinden.
 
 
+Het nieuwe concept is nog niet helemaal uitgewerkt, er is nog niet visuele feedback waaruit je kunt opmaken dat je überhaupt naar links of rechts kunt swipen. Ook zie je geen resultaten. Ik had veel verder willen gaan, maar ik kreeg Reactjs pas later wat beter in de vingers en misschien heb ik ook wel veel te moeilijk gedacht.
 
-
+![](https://github.com/TomasS666/frontend-applications/blob/master/CONCEPTFILES/concept1.jpeg)
