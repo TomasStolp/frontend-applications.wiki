@@ -22,7 +22,13 @@ De basis van SPARQL begon ik ondertussen wel te snappen, maar waar ik nog steeds
 Ik had nog wat moeite met het rondkomen van mijn concept, ik vond het niet heel erg sterk meer. Ik weet niet of het een goede oplossing is geweest gezien de tijd, maar
 toen heb ik mijn concept een beetje omgegooid en mijn doelgroep ook omdat het concept eigenlijk niet zo sterk meer voelde en misschien wil ik mij juist op de doelgroep richten die wat meer getrokken moet worden naar de musea. Zoals jongeren van 16 - 20.
 
-Toen ben ik wat gaan sparren met Ramon en Timo over mijn concept. Die hebben mij daar heel erg bij geholpen. Ramon zei dat ik het veel meer sexy mocht maken voor die doelgroep. Ook had ik iets meer interactie nodig. Toen kwam hij op het idee dat ik misschien iets tinderachtigs kon doen. Dat je naar links of rechts kunt swipen. 
+Toen ben ik wat gaan sparren met Ramon en Timo over mijn concept. Die hebben mij daar heel erg bij geholpen. Ramon zei dat ik het veel meer sexy mocht maken voor die doelgroep. Ook had ik iets meer interactie nodig. Toen kwam hij op het idee dat ik misschien iets tinderachtigs kon doen. Dat je naar links of rechts kunt swipen.
+
+Maar wat vraag ik dan aan de gebruiker? Timo vertelde dat ik misschien iets kon vragen zoals "Zou jij dit in een museum willen zien of niet?". 
+
+Dat leek mij een interessante, dat was een potentiële vraag die ik kon stellen aan de gebruiker. 
+
+Maar is dat interessant genoeg? Misschien moet ik wel helemaal niks vragen en in de interface duidelijk maken dat de gebruiker iets wel of niet leuk kan vinden ongeacht de context. 
 
 
 
