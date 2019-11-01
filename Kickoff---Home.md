@@ -20,6 +20,3 @@ De collectie bestaat overwegend uit objecten uit voormalig Nederlands-Indië. He
 ### Thesaurus
 Het NMVW heeft een thesaurus gemaakt. Dat is eigenlijk een hele grote boomstructuur met termen. Dit is kortom waarin alle termen zijn gedefinieerd. 
 
-## Linked Open Data
-### RDF
-
