@@ -30,5 +30,10 @@ Dat leek mij een interessante, dat was een potentiële vraag die ik kon stellen 
 
 Maar is dat interessant genoeg? Misschien moet ik wel helemaal niks vragen en in de interface duidelijk maken dat de gebruiker iets wel of niet leuk kan vinden ongeacht de context. 
 
+Uiteindelijk ben ik daar een beetje bij gebleven en ben ik het in de tussentijd gaan uitwerken.
+
+Ik ben nog niet helemaal tevreden, maar tevreden zal ik nooit zo snel zijn. Ik heb wel een beetje een onvoldaan gevoel over het feit dat dit concept niet meer helemaal realiseerbaar is. Ik neem nu even genoegen met mijn ideeën en de weg ernaar toe en als ik tijd over heb wil ik graag zelf verder werken aan dit project. Want toen ik beetje bij beetje ook iets op mijn beeldscherm kon genereren begon het iets meer tot leven te komen en begon ik het ook steeds leuker te vinden.
+
+
 
 
