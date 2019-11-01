@@ -1,9 +1,6 @@
 ## Wat is React?
 ReactJS is een component-based Javascript framework. De kracht van Reactjs is dat het een virtual-DOM bijhoudt. Een soort schaduw versie van jouw DOM. Als data dynamisch verandert, dan worden de veranderde componenten vergeleken met de DOM. Dan wordt alleen het component geupdate en niet de rest van de DOM, wat computerkracht scheelt.
 
-## Waarom koos ik voor React?
-Ik heb voor React gekozen 
-
 ## Gezamelijk onderzoek
 We zaten in een react groep waarvan er maar weinig framework ervaring hadden. Eerst ging iedereen zelf een beetje onderzoek doen, de eerste 10 minuten. Daarna wees Danny er terecht op dat we beter het onderzoek kunnen opsplitsen zodat we samen sterker staan. Ik ben toen bezig geweest naar het kijken van de architectuur van React. Wat voor model houden zij aan en hoe ziet dat model er uit ten opzichte van de
 
