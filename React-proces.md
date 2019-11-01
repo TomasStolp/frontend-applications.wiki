@@ -26,7 +26,8 @@ Als je bijvoorbeeld een request doet naar een database, duurt het vaak wel even 
 .finally() 
 ```
 
-Maar als je meerdere stappen wilt ondernemen en .then() gaat chainen, dan kan dit best langdradig worden. Daarom is volgens mij ```async await in het leven geroepen```. Op het moment
+Maar als je meerdere stappen wilt ondernemen en .then() gaat chainen, dan kan dit best langdradig worden. Daarom is volgens mij ```async await``` in het leven geroepen```. Met het keyword ```async``` kun je een function asynchronous maken. Binnen een functie waarvoor je async zet, kun je await gebruiken. Await kun je voor iets zetten wat je afwacht zoals een fetch. Als je het resultaat vervolgens om wilt zetten naar JSON met de .json() method, moet je die ook weer oppakken in een variabele waarin je dat await. Dat komt omdat .json() ook een promise returned omdat het even kan duren.
+Ik heb dit proces in een aparte module gestopt die ik in kan laden zodat ik overal queries zou kunnen schrijven en data kan returnen met deze functie
 
 ### React Router
 
