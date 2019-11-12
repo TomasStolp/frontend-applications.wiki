@@ -110,5 +110,11 @@ Op die manier kon ik in ```Place.js``` bij de data komen door het props object t
 States behuizen informatie / data die je kunt toevoegen en die iets over de "state" kunnen zeggen van dat specifieke component. Bijvoorbeeld of een product wel of niet op voorraad is. Dan zou je in een product component een state kunnen zetten waarin je zegt dat het product standaard op voorraad is en als er dan uit externe data blijkt dat het product is uitverkocht, dan veranderd de state naar "uitverkocht".
 
 ### GitHub pages deployment
+Op een goed moment was het tijd om ook het deployment gedeelte te regelen. Want ik voelde al aan dat dit waarschijnlijk niet in één keer goed zou gaan. En ik zat er helaas niet naast. Ik wilde bij Github pages deployen omdat mij dat de meest gangbare optie leek. Dat kwam omdat meerdere dat gingen proberen en Laurens dat ook een goede optie vond en omdat ik de week ervoor met Heroku wat gedoe had. Daarom dacht ik, laat ik het advies maar opvolgen.
+
+Deployment via Github pages was lastiger dan gedacht, ik begon met het volgen van een tutorial en daarna een paar andere. Het kwam erop neer dat het op een aantal manieren kon. Ik ben uiteindelijk gegaan voor de losse branch waarop ik mijn github pages aangooi. Omdat ik mijn build files netjes gescheiden wilde houden (wat overigens niet is gelukt door een stomme eigen fout gedurende het deployment proces). Maar goed, volgens de tutorial had ik de npm package ```gh-pages``` nodig. Deze maakt automatisch een branch aan op mijn github op het moment dat ik het command ``` npm run build ``` run, dan wordt er een build van mijn bestanden gemaakt en gepusht naar de branch ```gh-pages```. Vervolgens kan ik in mijn instellingen van Github aangeven dat Github pages wordt geactiveerd op die specifieke branch.
+
+#### Wat ging er dan mis?
+Ik kreeg keer op keer kreeg ik de content wel terug op mijn home-page. Maar zodra ik naar de places pagina ging, kreeg ik een 404 of leeg beeld. Ik heb alles geprobeerd en niets wilde werken. Ik heb uren lang met Ramon geprobeerd het te fixen en uiteindelijk bleek het dus te liggen aan mijn routing. Ik had namelijk een statische link in het menu gezet. Bijv. ```<a href="/places"/>``` dat werkt dus leuk lokaal, maar die vlieger gaat niet op op het moment dat je het op Github-pages zet. Dan klopt het pad niet meer en dan gaat alles uiteraard stuk.
 
 
