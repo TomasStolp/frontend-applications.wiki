@@ -7,6 +7,8 @@
     1. [Wat heb ik geleerd?](#wat-heb-ik-geleerd)
         1. [Beter begrip syntactic sugar Async Await](#beter-begrip-syntactic-sugar-async-await)
         2. [React Router](#react-router)
+        3. [Beter begrip van de flow van data in React en compoonents](#beter-begrip-van-de-flow-van-data-in-react-en-components)
+        4. [Props & States](#Props-&-States)
 
 
 
@@ -44,7 +46,7 @@ Ik heb dit proces in een aparte module gestopt die ik in kan laden zodat ik over
 ### React Router
 Ik heb React Router gebruikt om verschillende componenten in te laden in de app.js op basis van de request die de user doet. Daarvoor heb ik een npm package gebruikt die het leven een stuk gemakkelijker maakt. Ik moet alleen zeggen dat ik het uiteindelijk niet uitbundig heb gebruikt omdat ik vast liep met andere dingen binnen React waar ik later in dit verhaal op terugkom. Het enige waar ik geen erg in had was dat het een statische link de Route kan triggeren, maar dat je een aantal dingen moet wijzigen en een dynamische link moet gebruiken om het werkend te krijgen op Github Pages.
 
-### Beter begrip van de flow van data in React en compoonents
+### Beter begrip van de flow van data in React en components
 Het moeilijkste onderdeel van react en waarschijn
 
 ### Props & States
