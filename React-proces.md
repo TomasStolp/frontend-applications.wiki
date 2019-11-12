@@ -1,8 +1,14 @@
 ## Table of contents
 
-1. [Wat is react?](#user-content-wat-is-react)
-1. [Gezamelijk Onderzoek](#user-content-gezamelijk-onderzoek)
-1.2 [Discussie](#user-content-discussie)
+1. [Wat is react?](#wat-is-react)
+    1. [Gezamelijk Onderzoek](#gezamelijk-onderzoek)
+    2. [Discussie](#discussie)
+2. [Individueel proces](#individueel-proces)
+    1. [Wat heb ik geleerd?](#wat-heb-ik-geleerd)
+        1. [Beter begrip syntactic sugar Async Await](#beter-begrip-syntactic-sugar-async-await)
+        2. [React Router](#react-router)
+
+
 
 ## Wat is React?
 ReactJS is een component-based Javascript framework. De kracht van Reactjs is dat het een virtual-DOM bijhoudt. Een soort schaduw versie van jouw DOM. Als data dynamisch verandert, dan worden de veranderde componenten vergeleken met de DOM. Dan wordt alleen het component geupdate en niet de rest van de DOM, wat computerkracht scheelt.
