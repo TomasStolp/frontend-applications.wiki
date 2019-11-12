@@ -1,3 +1,7 @@
+## Table of contents
+
+* [Wat is react?](#user-content-wat-is-react)
+
 ## Wat is React?
 ReactJS is een component-based Javascript framework. De kracht van Reactjs is dat het een virtual-DOM bijhoudt. Een soort schaduw versie van jouw DOM. Als data dynamisch verandert, dan worden de veranderde componenten vergeleken met de DOM. Dan wordt alleen het component geupdate en niet de rest van de DOM, wat computerkracht scheelt.
 
