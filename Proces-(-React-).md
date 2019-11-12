@@ -83,10 +83,31 @@ Later bij **functional programming** ben ik **verder gegaan** met het **puur mak
 ### React Router
 Ik heb **React Router** gebruikt **om verschillende componenten** **in te laden** in de **app.js** op basis van de request die de user doet. Daarvoor heb ik een ```npm package``` gebruikt die het leven een stuk gemakkelijker maakt. Ik moet alleen zeggen dat ik het **uiteindelijk** **niet uitbundig** heb **gebruikt** **omdat ik vast liep met andere dingen** binnen React waar ik later in dit verhaal op terugkom. **Het enige waar ik geen erg in had** was dat het een **statische link de Route kan triggeren,** **maar** dat je een **aantal dingen** moet **wijzigen** en een **dynamische link moet ** **gebruiken** om het **werkend te krijgen op Github Pages.**
 
-### Beter begrip van de flow van data in React en components
-Het moeilijkste onderdeel van react vond ik hoe het dataverkeer loopt tussen verschillende componenten en geneste componenten. Het geven van props 
+#### Het router concept van React vs Nodejs
+In mijn hoofd werkte deze ```routes``` nog zoals in bijv. Nodejs. Als er een request binnen komt op een bepaalt pad, dan schotel ik de user een nieuwe pagina voor. Ik was vergeten dat behalve de data, alle componenten dynamisch zijn. Dus worden ook alleen maar de componenten die veranderen, verandert en de rest wordt niet opnieuw ingeladen.
 
-### Props & States
+### Beter begrip van de flow van data in React en components
+Het moeilijkste onderdeel van react vond ik hoe het dataverkeer loopt tussen verschillende componenten en geneste componenten. Het geven van props aan een component had ik vrij snel door. In mijn geval had ik ```Places.js``` waarin ik loopte over het ```Place.js``` component. In de Places.js haalde ik mijn data op. Deze loop had ik eigenlijk nog verder moeten nesten in een pagina of een ander component. Maar waar ik naartoe wil is dat ik in ```Places.js``` dus props mee kon geven waarin ik data toewees aan de aangemaakte attributen (props) zoals hieronder te zien is.
+
+## Props
+
+```javascript
+ const places = this.state.places.map((item, index) => ( 
+            <SingleObject
+                likechange={ this.likeChange }
+                appear={true} 
+                title={ item.title.value } 
+                key={ index }
+                imgPath={ item.img.value }
+                liked={ this.state.liked }
+            /> 
+        ));
+```
+
+Op die manier kon ik in ```Place.js``` bij de data komen door het props object te gebruiken ```javascript title={ this.props.title } ```
+
+### States
+States behuizen informatie / data die je kunt toevoegen en die iets over de "state" kunnen zeggen van dat specifieke component. Bijvoorbeeld of een product wel of niet op voorraad is. Dan zou je in een product component een state kunnen zetten waarin je zegt dat het product standaard op voorraad is en als er dan uit externe data blijkt dat het product is uitverkocht, dan veranderd de state naar "uitverkocht".
 
 ### GitHub pages deployment
 
