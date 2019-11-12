@@ -1,5 +1,6 @@
-- Links rechts klikken (goed of niet goed) 
-
+- Links rechts klikken (goed of niet goed)
+- Links en rechts door objecten heen kunnen swipen
+- De like of dislike state naar boven passeren.
 
 ## Nice to have
 - Links rechts swipe events
