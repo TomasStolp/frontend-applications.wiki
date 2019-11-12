@@ -15,9 +15,6 @@
     3. [Wat zou ik de volgende keer anders doen](#wat-zou-ik-de-volgende-keer-anders-doen)
 
 
-
-
-
 ## Wat is React?
 ReactJS is een component-based Javascript framework. De kracht van Reactjs is dat het een virtual-DOM bijhoudt. Een soort schaduw versie van jouw DOM. Als data dynamisch verandert, dan worden de veranderde componenten vergeleken met de DOM. Dan wordt alleen het component geupdate en niet de rest van de DOM, wat computerkracht scheelt.
 
@@ -66,24 +63,31 @@ export async function runQuery(url, query){
 
 ```
 
+**Hoe werkt deze functie?**
+Ik heb de functie in een apart Javascript bestand gezet waarin ik de functie ```export ``` zodat ik in de app.js of waar ik de functie ook nodig heb de functie kan importeren. Dat doe ik bijv. op de volgende manier:
+
+```javascript
+
+import { runQuery } from '../helpers/runQuery.js';
+
+```
+
+De functie krijgt twee argumenten mee. De url en de query. Deze wordt omgetoverd tot encoded uri waarnaar we een fetch request kunnen doen. We willen als format json terugkrijgen als response. Dit is overigens niet helemaal wat je terugkrijgt. In theorie krijg je een grote string terug met daarin een JSON structuur, maar daadwerkelijk JSON is het nog niet. Je moet dit weer omtoveren met de ```.json()``` method. De ```.json()``` method kan worden toegepast op body data, de grote string dus die we ontvangen. De method stuurt een promise terug die je ook weer moet afwachten. Daarna stuur ik de data weer terug en kan ik erbij via een ```.then()``` waarin ik verder aan de slag kan met de data.
+
+```javascript
+let req = fetch(url+"?query="+ encodeURIComponent(query) +"&format=json");
+```
+
 Later bij **functional programming** ben ik **verder gegaan** met het **puur maken** van de **onderliggende functionaliteit** van bovenstaande functie. Er zitten **namelijk** een **aantal stappen** in **deze functie** **voor** een heel **specifieke usecase.** **Functioneel** is het nu **absoluut niet** **omdat** ik en het samenstellen van een query en het fetchen in JSON format etc. doe. Als ik iets **andere data** zou willen **kan** ik dit **niet helemaal hergebruiken.** [Een beschrijving over dat proces kun je hier vinden](https://github.com/TomasS666/functional-programming/wiki/Functional-programming-in-mijn-project).
 
 ### React Router
 Ik heb **React Router** gebruikt **om verschillende componenten** **in te laden** in de **app.js** op basis van de request die de user doet. Daarvoor heb ik een ```npm package``` gebruikt die het leven een stuk gemakkelijker maakt. Ik moet alleen zeggen dat ik het **uiteindelijk** **niet uitbundig** heb **gebruikt** **omdat ik vast liep met andere dingen** binnen React waar ik later in dit verhaal op terugkom. **Het enige waar ik geen erg in had** was dat het een **statische link de Route kan triggeren,** **maar** dat je een **aantal dingen** moet **wijzigen** en een **dynamische link moet ** **gebruiken** om het **werkend te krijgen op Github Pages.**
 
 ### Beter begrip van de flow van data in React en components
-Het moeilijkste onderdeel van react en waarschijn
+Het moeilijkste onderdeel van react vond ik hoe het dataverkeer loopt tussen verschillende componenten en geneste componenten. Het geven van props 
 
 ### Props & States
 
 ### GitHub pages deployment
 
-## Algemene reflectie
 
-### Waar liep ik tegenaan?
-
-
-### Waar ben ik trots op?
-Ik ben er trots op dat ik uiteindelijk toch
-
-### Wat zou ik de volgende keer anders doen
