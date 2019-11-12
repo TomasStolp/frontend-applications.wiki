@@ -47,10 +47,29 @@ Als je bijvoorbeeld een request doet naar een database, duurt het vaak wel even 
 ```
 
 Maar als je meerdere stappen wilt ondernemen en .then() gaat chainen, dan kan dit best langdradig worden. Daarom is volgens mij ```async await``` in het leven geroepen```. Met het keyword ```async``` kun je een function asynchronous maken. Binnen een functie waarvoor je async zet, kun je await gebruiken. Await kun je voor iets zetten wat je afwacht zoals een fetch. Als je het resultaat vervolgens om wilt zetten naar JSON met de .json() method, moet je die ook weer oppakken in een variabele waarin je dat await. Dat komt omdat .json() ook een promise returned omdat het even kan duren.
-Ik heb dit proces in een aparte module gestopt die ik in kan laden zodat ik overal queries zou kunnen schrijven en data kan returnen met deze functie.
+
+### Hoe ik van de query functie een "helper" heb gemaakt
+Voor het ophalen en het omzetten van data naar JSON heb ik gebruik gemaakt van de functie van Laurens. Eerst wilde ik dit beter begrijpen en daarna wilde ik deze logica verbeteren en herbruikbaar maken. Het verbeteren heb ik gedaan in de zin van leesbaarheid. Ik heb de async/await syntax toegepast wat ik persoonlijk al een stuk leesbaarder vind. Het heeft alleen even geduurd voordat ik begreep dat een async funtion zelf ook weer een promise returned. Je kunt naar mijn weten dus ook niet direct de uitkomst van een promise binden aan een variabele. Althans, niet in de global scope. In React handel ik dat af in één .then() waarin ik de data set in de state van het component.
+
+Ik heb het proces van het maken van een query en het fetchen van data in een aparte module gestopt die ik in kan laden zodat ik overal queries zou kunnen schrijven en data kan returnen met deze functie. Tot voor kort zag de functie er zo uit:
+
+```javascript
+
+export async function runQuery(url, query){
+
+    let req = fetch(url+"?query="+ encodeURIComponent(query) +"&format=json");
+    let response = await req;
+    let data = await response.json();
+        
+    return data;
+}
+
+```
+
+Later bij **functional programming** ben ik **verder gegaan** met het **puur maken** van de **onderliggende functionaliteit** van bovenstaande functie. Er zitten **namelijk** een **aantal stappen** in **deze functie** **voor** een heel **specifieke usecase.** **Functioneel** is het nu **absoluut niet** **omdat** ik en het samenstellen van een query en het fetchen in JSON format etc. doe. Als ik iets **andere data** zou willen **kan** ik dit **niet helemaal hergebruiken.** [Een beschrijving over dat proces kun je hier vinden](https://github.com/TomasS666/functional-programming/wiki/Functional-programming-in-mijn-project).
 
 ### React Router
-Ik heb React Router gebruikt om verschillende componenten in te laden in de app.js op basis van de request die de user doet. Daarvoor heb ik een npm package gebruikt die het leven een stuk gemakkelijker maakt. Ik moet alleen zeggen dat ik het uiteindelijk niet uitbundig heb gebruikt omdat ik vast liep met andere dingen binnen React waar ik later in dit verhaal op terugkom. Het enige waar ik geen erg in had was dat het een statische link de Route kan triggeren, maar dat je een aantal dingen moet wijzigen en een dynamische link moet gebruiken om het werkend te krijgen op Github Pages.
+Ik heb **React Router** gebruikt **om verschillende componenten** **in te laden** in de **app.js** op basis van de request die de user doet. Daarvoor heb ik een ```npm package``` gebruikt die het leven een stuk gemakkelijker maakt. Ik moet alleen zeggen dat ik het **uiteindelijk** **niet uitbundig** heb **gebruikt** **omdat ik vast liep met andere dingen** binnen React waar ik later in dit verhaal op terugkom. **Het enige waar ik geen erg in had** was dat het een **statische link de Route kan triggeren,** **maar** dat je een **aantal dingen** moet **wijzigen** en een **dynamische link moet ** **gebruiken** om het **werkend te krijgen op Github Pages.**
 
 ### Beter begrip van de flow van data in React en components
 Het moeilijkste onderdeel van react en waarschijn
