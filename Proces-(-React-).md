@@ -114,7 +114,6 @@ for(places in this.state.places){
         likechange={ place.likeChange }
         appear={true} 
         title={ place.title.value } 
-        key={ index }
         imgPath={ item.img.value }
         liked={ this.state.liked }
     /> 
