@@ -105,7 +105,45 @@ Op die manier kon ik in ```Place.js``` bij de data komen door het props object t
 States behuizen informatie / data die je kunt toevoegen en die iets over de "state" kunnen zeggen van dat specifieke component. Bijvoorbeeld of een product wel of niet op voorraad is. Dan zou je in een product component een state kunnen zetten waarin je zegt dat het product standaard op voorraad is en als er dan uit externe data blijkt dat het product is uitverkocht, dan veranderd de state naar "uitverkocht".
 
 ### Component loops
-In ```Places.js``` loop ik over het ```Place.js``` component heen. De manier waarop ik dat ging doen was mijn grootste vraag. Wat is gebruikelijk? Je kunt er overheen loopen met een for loop, maar stel voor dat je alleen één item wilt laten zien en dan de volgende uit één array zou willen renderen, dan kun je dat niet doen met een for loop. Daarom heb ik de ```.map()``` method gebruikt op de array waarin de data zit. Daarmee loop ik over alle items heen en plaats ik de data als props in een component. Dit stuurt weer een nieuwe array terug, daarom kan ik daarmee doen wat ik wil. Dat is reden waarom ik nu het resultaat van die map buiten de render plaats. Omdat ik dan vervolgens in de render één item ophaal uit die array en op een bepaalde event verander ik dan de index naar het item wat ik vervolgens wil ophalen.
+In Places.js loop ik over het Place.js component heen. De manier waarop ik dat ging doen was mijn grootste vraag. Wat is gebruikelijk? Je kunt er overheen loopen met een for loop, maar stel voor dat je alleen één item wilt laten zien en dan de volgende uit één array zou willen renderen, dan kun je dat niet doen met een for loop zoals in het voorbeeld hieronder
+
+```javascript 
+
+for(places in this.state.places){
+    <SingleObject
+        likechange={ place.likeChange }
+        appear={true} 
+        title={ place.title.value } 
+        key={ index }
+        imgPath={ item.img.value }
+        liked={ this.state.liked }
+    /> 
+}
+
+```
+Problemen met de for loop in dit geval:
+Allereerst loop je nu alleen over alle objecten heen, wat niet helemaal het gewenste resultaat is.
+Ik wil namelijk dat er maar één item te zien is.
+Nog een iets moois wat ```javascript .map()```
+
+
+```javascript
+
+ const places = this.state.places.map((item, index) => ( 
+            <SingleObject
+                likechange={ this.likeChange }
+                appear={true} 
+                title={ item.title.value } 
+                key={ index }
+                imgPath={ item.img.value }
+                liked={ this.state.liked }
+            /> 
+        ));
+
+
+```
+
+Daarom heb ik de .map() method gebruikt op de array waarin de data zit. Daarmee loop ik over alle items heen en plaats ik de data als props in een component. Dit stuurt weer een nieuwe array terug, daarom kan ik daarmee doen wat ik wil. Dat is reden waarom ik nu het resultaat van die map buiten de render plaats. Omdat ik dan vervolgens in de render één item ophaal uit die array en op een bepaalde event verander ik dan de index naar het item wat ik vervolgens wil ophalen.
 
 ### GitHub pages deployment
 Op een goed moment was het tijd om ook het deployment gedeelte te regelen. Want ik voelde al aan dat dit waarschijnlijk niet in één keer goed zou gaan. En ik zat er helaas niet naast. Ik wilde bij Github pages deployen omdat mij dat de meest gangbare optie leek. Dat kwam omdat meerdere dat gingen proberen en Laurens dat ook een goede optie vond en omdat ik de week ervoor met Heroku wat gedoe had. Daarom dacht ik, laat ik het advies maar opvolgen.
