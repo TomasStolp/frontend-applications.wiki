@@ -9,10 +9,6 @@
         2. [React Router](#react-router)
         3. [Beter begrip van de flow van data in React en compoonents](#beter-begrip-van-de-flow-van-data-in-react-en-components)
         4. [Props & States](#props--states)
-3. [Algemene reflectie](#algemene-reflectie)
-    1. [Waar liep ik tegenaan?](#waar-liep-ik-tegenaan)
-    2. [Waar ben ik trots op?](#waar-ben-ik-trots-op)
-    3. [Wat zou ik de volgende keer anders doen](#wat-zou-ik-de-volgende-keer-anders-doen)
 
 
 ## Wat is React?
