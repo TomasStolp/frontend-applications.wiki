@@ -2,7 +2,7 @@
 
 1. [Wat is react?](#wat-is-react)
     1. [Gezamelijk Onderzoek](#gezamelijk-onderzoek)
-    2. [Discussie](#discussie)
+   
 2. [Individueel proces](#individueel-proces)
     1. [Wat heb ik geleerd?](#wat-heb-ik-geleerd)
         1. [Beter begrip syntactic sugar Async Await](#beter-begrip-syntactic-sugar-async-await)
