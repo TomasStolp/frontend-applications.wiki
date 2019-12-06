@@ -1,11 +1,13 @@
 ## Wat zijn JS frameworks?
 JS frameworks zijn een soort van hulpmiddelen geschreven in JavaScript die jij kunt inzetten als je complexere websites gaat bouwen. 
 
+## Wanneer zet je een framework in?
+Zodra je echt met dynamische data gaat werken, is het handig om een framework in te zetten. Normaliter gebruik je vanilla JS, maar op het moment dat er veel data verkeer ontstaat, dan kost dat veel werkkracht omdat je constant http requests aan het doen bent om data op te halen / manipuleren. Bij elke request moet je de hele pagina opnieuw renderen terwijl een framework (zoals React) daar slimme oplossingen voor heeft. React houdt een schaduw DOM (virtual DOM) tegenover de daadwerkelijke DOM. ls 
+
 ## Waarom frameworks?
 Frame
 
-## Wanneer zet je een framework in?
-Zodra je echt met dynamische data gaat werken,
+
 
 ## Wanneer gebruik je geen framework?
 Als je weinig tot geen dynamiek in jouw data hebt (of geen data hebt)
