@@ -23,6 +23,8 @@ We zaten in een react groep waarvan er maar weinig framework ervaring hadden. Ee
 
 ## Individueel proces
 
+Link naar de algemene [App.js](https://github.com/TomasS666/frontend-applications/blob/master/src/App.js)
+
 ### Wat heb ik geleerd? 
 
 #### Beter begrip syntactic sugar Async Await 
